@@ -18,7 +18,7 @@
 | ------- | ----------- | ---- | ------------- |
 | `CraftingStation` | Crafting station where it's available | `Setting type: CraftingTable` | `Default value: Forge` |
 | `CraftingStationLevel` | Crafting station level required to craft | `Setting type: Int32` | `Default value: 1` |
-| `CraftingCosts` | Materials needed to craft it. None or Blank will use Default settings. | `Setting type: String` | `Default value: Bronze:20` |
+| `CraftingCosts` | Materials needed to craft it. None or Blank will use Default settings. | `Setting type: String` | `Default value: BlackMetal:20` |
 | `BasePierceDamage` | The piercing damage dealt by the shuriken. | `Setting type: Single` | `Default value: 35` |
 | `PierceDamagePerLevel` | The bonus piercing damage dealt by the shuriken every time you upgrade. | `Setting type: Single` | `Default value: 5` |
 | `BaseSlashingDamage` | The piercing damage dealt by the shuriken. | `Setting type: Single` | `Default value: 35` |
@@ -90,7 +90,7 @@
 | ------- | ----------- | ---- | ------------- |
 | `CraftingStation` | Crafting station where it's available | `Setting type: CraftingTable` | `Default value: Forge` |
 | `CraftingStationLevel` | Crafting station level required to craft | `Setting type: Int32` | `Default value: 1` |
-| `CraftingCosts` | Materials needed to craft it. None or Blank will use Default settings. | `Setting type: String` | `Default value: Bronze:20` |
+| `CraftingCosts` | Materials needed to craft it. None or Blank will use Default settings. | `Setting type: String` | `Default value: Iron:20` |
 | `BasePierceDamage` | The piercing damage dealt by the shuriken. | `Setting type: Single` | `Default value: 15` |
 | `PierceDamagePerLevel` | The bonus piercing damage dealt by the shuriken every time you upgrade. | `Setting type: Single` | `Default value: 5` |
 | `BaseSlashingDamage` | The piercing damage dealt by the shuriken. | `Setting type: Single` | `Default value: 5` |
